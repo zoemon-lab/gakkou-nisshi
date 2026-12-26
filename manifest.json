@@ -1,0 +1,27 @@
+{
+  "name": "ガッコウニッシ｜学校日誌（天気・出欠・行事・来校者）",
+  "short_name": "ガッコウニッシ",
+  "description": "毎日：日付・曜日・天気（朝・昼・帰り）・気温・湿度、学級ごとの在籍・欠席（病欠／事故欠／出停／忌引）・遅刻・早退。出席すべき数＝在籍−出停−忌引、出席率も自動。行事・できごと、来校者（時刻・氏名・所属・用件・対応者）、出張・休暇・研修の職員",
+  "id": "/gakkou-nisshi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
